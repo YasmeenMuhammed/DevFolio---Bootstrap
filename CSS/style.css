@@ -625,7 +625,10 @@ footer {
     #Number {
         padding-block: 2rem;
     }
-
+#Carousel,
+#Contact{
+    background-attachment: scroll;
+}
 }
 
 
